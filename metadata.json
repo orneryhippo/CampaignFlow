@@ -1,0 +1,5 @@
+{
+  "name": "CampaignFlow AI",
+  "description": "An end-to-end email marketing generator that creates professional copy, catchy subject lines, and high-quality visuals using the latest Gemini models.",
+  "requestFramePermissions": []
+}
